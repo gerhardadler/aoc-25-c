@@ -1,0 +1,16 @@
+{
+  "editor.formatOnSave": true,
+  "[c]": {
+    "editor.defaultFormatter": "xaver.clang-format"
+  },
+  "files.associations": {
+    "cstdlib": "c",
+    "dirent.h": "c",
+    "in.h": "c",
+    "stdio.h": "c",
+    "stdlib.h": "c",
+    "chrono": "c"
+  },
+  // "C_Cpp.intelliSenseEngine": "disabled",
+  // "clangd.path": "clangd",
+}
